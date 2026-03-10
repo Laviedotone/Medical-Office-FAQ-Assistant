@@ -1,0 +1,167 @@
+GREENFIELD FAMILY MEDICAL CLINIC
+NOTICE OF PRIVACY PRACTICES
+HIPAA Compliance Notice — Effective Date: January 1, 2026
+
+THIS NOTICE DESCRIBES HOW MEDICAL INFORMATION ABOUT YOU MAY BE USED AND
+DISCLOSED AND HOW YOU CAN GET ACCESS TO THIS INFORMATION. PLEASE REVIEW
+IT CAREFULLY.
+
+=============================================================
+SECTION 1: OUR COMMITMENT TO YOUR PRIVACY
+=============================================================
+
+Greenfield Family Medical Clinic ("we," "our," "the practice") is committed to
+protecting the privacy of your health information. We are required by law to:
+  - Maintain the privacy of your Protected Health Information (PHI)
+  - Provide you with this Notice of our legal duties and privacy practices
+  - Follow the terms described in this Notice
+  - Notify you in the event of a breach of your unsecured PHI
+
+Protected Health Information (PHI) includes any information that identifies you
+and relates to your past, present, or future physical or mental health condition,
+health care treatment, or payment for health care.
+
+=============================================================
+SECTION 2: HOW WE USE AND DISCLOSE YOUR HEALTH INFORMATION
+=============================================================
+
+Without Your Written Authorization, We May Use Your Information For:
+
+2.1 Treatment:
+We may share your health information with physicians, nurses, specialists, and other
+healthcare professionals involved in your care. Example: Sharing your medical record
+with a referred cardiologist.
+
+2.2 Payment:
+We may use and disclose your information to bill and receive payment for services.
+Example: Sending a claim to your insurance company that includes your diagnosis and
+procedure codes.
+
+2.3 Healthcare Operations:
+We may use your information for our internal business functions, including quality
+assessments, staff training, audits, and accreditation.
+Example: A supervisor reviewing a nurse's charting for training purposes.
+
+2.4 Required by Law:
+We will disclose your information when required by federal, state, or local law.
+Examples include public health reporting, abuse/neglect reporting, and court orders.
+
+2.5 Public Health Activities:
+We may report information to public health authorities to prevent or control disease,
+injury, disability, or death (e.g., reporting communicable diseases to the Illinois
+Department of Public Health).
+
+2.6 Abuse or Neglect:
+We are required by law to report suspected child abuse, elder abuse, or domestic
+violence to appropriate authorities.
+
+2.7 Serious Threats to Health or Safety:
+If we believe in good faith that disclosing information is necessary to prevent a
+serious and imminent threat to you or others, we may share information with law
+enforcement or others able to prevent the threat.
+
+2.8 Appointments and Reminders:
+We may contact you by phone, text, or email to remind you of upcoming appointments
+or notify you of test results, unless you have requested alternative communication.
+
+=============================================================
+SECTION 3: USES REQUIRING YOUR WRITTEN AUTHORIZATION
+=============================================================
+
+Most other uses and disclosures of your PHI require your written authorization,
+including:
+  - Marketing communications
+  - Sale of your health information
+  - Disclosure of psychotherapy notes
+  - Sharing information with your employer
+  - Sharing information with your family members (except in emergencies)
+
+You may revoke any authorization you have given us, in writing, at any time.
+
+=============================================================
+SECTION 4: YOUR RIGHTS REGARDING YOUR HEALTH INFORMATION
+=============================================================
+
+4.1 Right to Access:
+You have the right to inspect and receive a copy of your medical record.
+  - Requests must be submitted in writing.
+  - We will respond within 30 days (or 60 days if records are off-site).
+  - We may charge a reasonable fee for copies (Illinois state rate: $1.00/page
+    for first 25 pages; $0.25/page thereafter).
+  - Electronic copies (via portal) are available free of charge.
+
+4.2 Right to Amend:
+You may request that we correct or update your health information if you believe
+it is inaccurate. We may deny your request if we determine the record is accurate
+and complete. Requests must be submitted in writing with the reason for the amendment.
+
+4.3 Right to an Accounting of Disclosures:
+You may request a list of disclosures we have made of your PHI for purposes other
+than treatment, payment, and healthcare operations, going back 6 years.
+
+4.4 Right to Request Restrictions:
+You may request that we limit how we use or share your information. We are not
+required to agree to your request, except in the following case: If you pay for
+a service in full out of pocket, you may request that we not bill your insurance
+and not disclose information about that service to your insurance company.
+
+4.5 Right to Confidential Communications:
+You may request that we communicate with you by a specific means (e.g., home phone
+only, no voicemails) or at a specific location. We will accommodate reasonable requests.
+
+4.6 Right to a Paper Copy of This Notice:
+You may request a paper copy of this notice at any time.
+
+4.7 Right to Be Notified of a Breach:
+We will notify you if your unsecured PHI is breached, as required by the HIPAA
+Breach Notification Rule.
+
+=============================================================
+SECTION 5: ELECTRONIC HEALTH RECORDS AND PATIENT PORTAL
+=============================================================
+
+Our clinic uses an Electronic Health Record (EHR) system to store your health
+information. The patient portal (www.greenfieldmedical.com/portal) provides secure
+online access to:
+  - Appointment scheduling and history
+  - Lab and test results
+  - Medication list and refill requests
+  - Secure messaging with your care team
+  - Billing and payment history
+  - Immunization records
+
+The portal uses 256-bit encryption and multi-factor authentication to protect your
+information. You are responsible for keeping your login credentials confidential.
+
+=============================================================
+SECTION 6: COMPLAINTS
+=============================================================
+
+If you believe your privacy rights have been violated, you have the right to file a
+complaint with:
+
+  Our Privacy Officer:
+    Greenfield Family Medical Clinic
+    Attn: Privacy Officer
+    1200 Medical Plaza Drive, Suite 100
+    Edwardsville, IL 62025
+    Phone: (618) 555-0192
+    Email: privacy@greenfieldmedical.com
+
+  U.S. Department of Health & Human Services:
+    Office for Civil Rights
+    www.hhs.gov/hipaa/filing-a-complaint
+    Phone: 1-800-368-1019
+
+You will NOT be retaliated against for filing a complaint.
+
+=============================================================
+SECTION 7: CONTACT AND EFFECTIVE DATE
+=============================================================
+
+For questions about this notice or your privacy rights, contact our Privacy Officer
+at the address or phone number listed in Section 6.
+
+This Notice is effective January 1, 2026. We reserve the right to change this Notice
+and the change will apply to all PHI we already have as well as information we
+receive in the future. Updated notices will be posted in our office and on our website.
