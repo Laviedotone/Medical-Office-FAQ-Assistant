@@ -1,5 +1,6 @@
 # ─────────────────────────────────────────────────────────────────────────────
 # Dockerfile — Medical Office FAQ RAG Assistant (Project 2)
+# Optimized for minimal image size
 # ─────────────────────────────────────────────────────────────────────────────
 # Build:  docker build -t medical-faq-rag .
 # Run:    docker run -it --env-file .env -v $(pwd)/chroma_db:/app/chroma_db medical-faq-rag
@@ -7,28 +8,32 @@
 
 FROM python:3.11-slim
 
-# Set working directory inside the container
 WORKDIR /app
 
-# Install system dependencies needed by some Python packages
+# Install only what's absolutely needed at the OS level
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    build-essential \
+    gcc \
     && rm -rf /var/lib/apt/lists/*
 
-# Copy and install Python dependencies first (layer caching)
-COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+# Install dependencies directly — torch excluded to keep image small.
+# sentence-transformers pulls a CPU-only minimal torch automatically.
+RUN pip install --no-cache-dir \
+    groq \
+    sentence-transformers \
+    chromadb \
+    pdfplumber \
+    python-docx \
+    python-dotenv \
+    pytest
 
-# Copy application source code
-COPY src/       ./src/
-COPY Main.py    .
-COPY data/      ./data/
+# Copy application source
+COPY src/    ./src/
+COPY Main.py .
+COPY data/   ./data/
 
-# ChromaDB persistence directory (mount a volume here to persist between runs)
+# ChromaDB persistence directory
 RUN mkdir -p /app/chroma_db
 
-# Environment variables (override with --env-file .env at runtime)
 ENV PYTHONUNBUFFERED=1
 
-# Default command — runs the interactive QA assistant
 CMD ["python", "Main.py"]
