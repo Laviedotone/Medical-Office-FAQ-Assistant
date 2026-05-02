@@ -32,7 +32,7 @@ Be concise, professional, and patient-friendly."""
 class GroqGenerator(BaseGenerator):
     """Calls the Groq API to generate a grounded answer."""
 
-    MODEL = "llama3-70b-8192"
+    MODEL = "llama-3.3-70b-versatile"
 
     def __init__(self, api_key: Optional[str] = None):
         if not _GROQ_AVAILABLE:

@@ -63,7 +63,7 @@ SAMPLE_CHUNKS = [
 class TestRetriever:
 
     def _make_retriever(self, results=None, n_results=5):
-        store = MockVectorStore(results or SAMPLE_CHUNKS)
+        store = MockVectorStore(SAMPLE_CHUNKS if results is None else results)
         return Retriever(MockEmbedder(), store, n_results=n_results)
 
     def test_returns_chunks_from_store(self):
