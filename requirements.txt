@@ -1,22 +1,25 @@
-# Medical Office FAQ RAG Assistant — Python Dependencies
+# Medical Office FAQ RAG Assistant — Project 2
 # Install with: pip install -r requirements.txt
-# Tested on Python 3.10+
+# Python 3.10+
 
-# --- Groq SDK (chat completion / generation) ---
-# Free API key at: https://console.groq.com
+# --- Groq LLM API ---
 groq>=0.9.0
 
-# --- Local embeddings (no API key, runs on your machine) ---
-sentence-transformers>=3.0.0
-
-# --- LangChain text splitter (chunking only) ---
-langchain-text-splitters>=0.2.0
+# --- Local sentence-transformers embedder ---
+sentence-transformers>=2.7.0
 
 # --- Vector database ---
 chromadb>=0.5.0
 
-# --- PDF parsing (layout-aware; handles tables) ---
+# --- Document loaders ---
 pdfplumber>=0.10.0
-
-# --- Word document parsing ---
 python-docx>=1.1.0
+
+# --- Environment variable management ---
+python-dotenv>=1.0.0
+
+# --- Testing ---
+pytest>=8.0.0
+
+# --- Indirect pinning for stability ---
+torch>=2.0.0

@@ -1,7 +1,33 @@
-.env
-chroma_db/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
 .venv/
 venv/
+env/
+
+# Environment / secrets — NEVER commit this
+.env
+
+# ChromaDB persisted data
+chroma_db/
+
+# HuggingFace model cache (large — do not commit)
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
 .DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
